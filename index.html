@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sadhana Khimji Maru — Resume</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Sadhana Khimji Maru</h1>
+        <p class="tagline">Shipping & Logistics Professional — HDP TRADING COMPANY</p>
+      </div>
+      <div class="contact-actions">
+        <a href="mailto:sadhanamaru88@gmail.com" class="btn">Email</a>
+        <a href="sandbox:/mnt/data/Sadhana Resume Shipping.pdf" class="btn ghost" download>Download Resume (PDF)</a>
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Logistics & Operations Coordinator</h2>
+        <p class="lead">
+          Dedicated shipping and logistics professional with over three years of experience
+          in cargo coordination, documentation management, and customer service. Seeking opportunities
+          to optimize operations and deliver on-time, cost-effective logistics solutions.
+        </p>
+
+        <div class="quick-info">
+          <div><strong>Email:</strong> sadhanamaru88@gmail.com</div>
+          <div><strong>Phone:</strong> 8828077794</div>
+          <div><strong>Location:</strong> Dombivli, Mumbai</div>
+        </div>
+
+        <div class="cta-row">
+          <a href="#experience" class="btn primary">View Experience</a>
+          <a href="#contact" class="btn">Contact</a>
+        </div>
+      </div>
+
+      <aside class="hero-right card">
+        <h3>Skills</h3>
+        <ul class="skills">
+          <li>Logistics & Supply Chain Management</li>
+          <li>Documentation & Export Procedures</li>
+          <li>Inventory & Delivery Tracking</li>
+          <li>Data Analysis & KPI Reporting</li>
+          <li>Problem Solving & Coordination</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section id="experience" class="section card">
+      <h3>Experience</h3>
+
+      <article class="job">
+        <h4>HDP TRADING COMPANY — Logistics & Operations Coordinator (Current)</h4>
+        <p class="job-period">Present</p>
+        <ul>
+          <li>Coordinating logistics and operations for HDP, including managing transportation, storage, and delivery of goods to ensure efficient supply chain management.</li>
+          <li>Collaborating with team members, departments, and external stakeholders for timely execution of logistics and operational activities.</li>
+          <li>Providing timely and effective assistance to team, supervisors, and management — troubleshooting operational issues and supporting during peak/unforeseen periods.</li>
+          <li>Assessing current logistics procedures, analysing data to identify areas for improvement, and recommending process changes to reduce costs and increase customer satisfaction.</li>
+          <li>Conducting regular analysis and reporting on logistics KPIs — delivery timelines, transportation costs, inventory management, and customer service metrics to identify trends and optimise performance.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <h4>CHEMKART INDIA — Purchase Executive / Customer Care Executive (Aug 2023 – Aug 2024)</h4>
+        <p class="job-period">Aug 2023 — Aug 2024</p>
+        <ul>
+          <li>Reviewed quotations, negotiated rates, made comparative statements and obtained management approvals.</li>
+          <li>Co-ordinated timely release of import cargo arriving by road, sea & airway; managed transporter scheduling, tracking and delivery.</li>
+          <li>Resolved supply, quality, service and invoicing issues with vendors; maintained documentation (COO, COA, BL, packing list, commercial invoice).</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <h4>CMA-CGM SHIPPING — Booking / Documentation (Aug 2021 – Jul 2023)</h4>
+        <p class="job-period">Aug 2021 — Jul 2023</p>
+        <ul>
+          <li>Applied export procedures and documentation knowledge to support shipping operations.</li>
+          <li>Maintained allocation records for container space and freight charges; handled customer queries and correspondence.</li>
+        </ul>
+      </article>
+
+      <p class="source-note">Resume source: <em>Sadhana Resume Shipping.pdf</em>. :contentReference[oaicite:1]{index=1}</p>
+    </section>
+
+    <section id="education" class="section card">
+      <h3>Education</h3>
+      <ul>
+        <li><strong>Bachelor of Commerce</strong> — Mumbai University (2017 - 2020)</li>
+        <li><strong>Higher Secondary Certificate</strong> — Maharashtra State Board (2016 - 2017)</li>
+        <li><strong>Secondary School Certificate</strong> — Maharashtra State Board (2014 - 2015)</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section card">
+      <h3>Contact</h3>
+      <p>Want to reach out? Use the form below — it's client-side only (opens your email client on submit).</p>
+
+      <form id="contactForm" class="contact-form" action="mailto:sadhanamaru88@gmail.com" method="GET" onsubmit="return handleContact(event)">
+        <label>
+          Name
+          <input type="text" id="name" name="name" required />
+        </label>
+
+        <label>
+          Message
+          <textarea id="message" name="message" rows="4" required></textarea>
+        </label>
+
+        <div class="form-row">
+          <button type="submit" class="btn primary">Send Email</button>
+          <button type="button" id="copyEmail" class="btn ghost">Copy Email</button>
+        </div>
+      </form>
+
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Sadhana Khimji Maru — Logistics & Shipping</p>
+        <p class="small">Languages: English • Hindi • Gujarati • Marathi</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
